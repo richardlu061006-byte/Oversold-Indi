@@ -14,7 +14,7 @@
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 49.619254399742374,
+      "rsi": 49.61925439974225,
       "score": 0.0,
       "severity": "neutral"
     },
@@ -23,8 +23,8 @@
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 45.053093307230604,
-      "score": 0.7,
+      "rsi": 45.05309330723057,
+      "score": 0.4,
       "severity": "watch"
     },
     "ASTS": {
@@ -32,7 +32,7 @@
       "first_alert_on": null,
       "last_notified_on": "2026-10-15",
       "last_seen_on": "2026-12-16",
-      "rsi": 33.11898962228604,
+      "rsi": 33.11898962228619,
       "score": 18.2,
       "severity": "watch"
     },
@@ -41,7 +41,7 @@
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 60.133545831271825,
+      "rsi": 60.13354583127477,
       "score": 0.0,
       "severity": "neutral"
     },
@@ -50,7 +50,7 @@
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 45.54154785302528,
+      "rsi": 45.541547853025264,
       "score": 0.0,
       "severity": "neutral"
     },
@@ -59,8 +59,8 @@
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 38.19662091997623,
-      "score": 3.6,
+      "rsi": 38.196620919976866,
+      "score": 3.4,
       "severity": "watch"
     },
     "BTC-USD": {
@@ -68,8 +68,8 @@
       "first_alert_on": null,
       "last_notified_on": "2026-12-04",
       "last_seen_on": "2026-12-16",
-      "rsi": 27.314398498147284,
-      "score": 12.8,
+      "rsi": 27.32894430741605,
+      "score": 12.7,
       "severity": "watch"
     },
     "CL=F": {
@@ -77,8 +77,8 @@
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 39.00262729359901,
-      "score": 8.1,
+      "rsi": 37.903844573517134,
+      "score": 9.6,
       "severity": "watch"
     },
     "COIN": {
@@ -86,8 +86,8 @@
       "first_alert_on": null,
       "last_notified_on": "2026-11-20",
       "last_seen_on": "2026-12-16",
-      "rsi": 31.45595522711821,
-      "score": 30.9,
+      "rsi": 31.455955227109456,
+      "score": 30.8,
       "severity": "watch"
     },
     "CRCL": {
@@ -104,7 +104,7 @@
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 48.554875808530056,
+      "rsi": 48.554875808525296,
       "score": 0.0,
       "severity": "neutral"
     },
@@ -113,34 +113,34 @@
       "first_alert_on": null,
       "last_notified_on": "2026-12-09",
       "last_seen_on": "2026-12-16",
-      "rsi": 35.40345847632328,
+      "rsi": 35.40345847632291,
       "score": 0.0,
       "severity": "neutral"
     },
     "EURUSD=X": {
-      "alerting": true,
-      "first_alert_on": "2026-12-16",
+      "alerting": false,
+      "first_alert_on": null,
       "last_notified_on": "2026-12-16",
       "last_seen_on": "2026-12-16",
-      "rsi": 24.636305556051298,
-      "score": 61.8,
-      "severity": "oversold"
+      "rsi": 31.189777186942734,
+      "score": 6.1,
+      "severity": "watch"
     },
     "GBPUSD=X": {
-      "alerting": true,
-      "first_alert_on": "2026-12-16",
+      "alerting": false,
+      "first_alert_on": null,
       "last_notified_on": "2026-12-16",
       "last_seen_on": "2026-12-16",
-      "rsi": 23.708924801474197,
-      "score": 66.2,
-      "severity": "oversold"
+      "rsi": 27.411358451968226,
+      "score": 21.9,
+      "severity": "watch"
     },
     "GEV": {
       "alerting": false,
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 49.971401973635686,
+      "rsi": 49.971401973541695,
       "score": 0.0,
       "severity": "neutral"
     },
@@ -158,7 +158,7 @@
       "first_alert_on": null,
       "last_notified_on": "2026-11-20",
       "last_seen_on": "2026-12-16",
-      "rsi": 37.02186667288066,
+      "rsi": 37.02186667288059,
       "score": 6.9,
       "severity": "watch"
     },
@@ -167,7 +167,7 @@
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 46.92972233391896,
+      "rsi": 46.92972232786658,
       "score": 0.0,
       "severity": "neutral"
     },
@@ -176,7 +176,7 @@
       "first_alert_on": null,
       "last_notified_on": "2026-11-02",
       "last_seen_on": "2026-12-16",
-      "rsi": 41.22596000079713,
+      "rsi": 41.22596000079704,
       "score": 4.0,
       "severity": "watch"
     },
@@ -185,7 +185,7 @@
       "first_alert_on": null,
       "last_notified_on": "2026-10-19",
       "last_seen_on": "2026-12-16",
-      "rsi": 36.26739376626706,
+      "rsi": 36.26739376626606,
       "score": 7.0,
       "severity": "watch"
     },
@@ -194,7 +194,7 @@
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 72.32406749738777,
+      "rsi": 69.77754974738518,
       "score": 0.0,
       "severity": "neutral"
     },
@@ -212,7 +212,7 @@
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 58.62709947095057,
+      "rsi": 58.6270994709511,
       "score": 0.0,
       "severity": "neutral"
     },
@@ -221,7 +221,7 @@
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 27.825186252486404,
+      "rsi": 27.825186252484983,
       "score": 40.7,
       "severity": "watch"
     },
@@ -230,7 +230,7 @@
       "first_alert_on": null,
       "last_notified_on": "2026-11-06",
       "last_seen_on": "2026-12-16",
-      "rsi": 55.71599636504222,
+      "rsi": 55.71599636504311,
       "score": 0.0,
       "severity": "neutral"
     },
@@ -239,7 +239,7 @@
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 43.04801030349914,
+      "rsi": 43.048010303498955,
       "score": 0.0,
       "severity": "neutral"
     },
@@ -248,7 +248,7 @@
       "first_alert_on": null,
       "last_notified_on": "2026-11-24",
       "last_seen_on": "2026-12-16",
-      "rsi": 33.01780978373829,
+      "rsi": 33.01780981868231,
       "score": 22.5,
       "severity": "watch"
     },
@@ -257,7 +257,7 @@
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 35.34944256036391,
+      "rsi": 35.349442560363784,
       "score": 4.7,
       "severity": "watch"
     },
@@ -266,7 +266,7 @@
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 53.128339302261104,
+      "rsi": 53.12833930241293,
       "score": 0.0,
       "severity": "neutral"
     },
@@ -275,7 +275,7 @@
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 42.04136817783535,
+      "rsi": 42.04136817783352,
       "score": 1.0,
       "severity": "watch"
     },
@@ -284,7 +284,7 @@
       "first_alert_on": null,
       "last_notified_on": "2026-10-05",
       "last_seen_on": "2026-12-16",
-      "rsi": 57.862609600679555,
+      "rsi": 57.86260960072092,
       "score": 0.0,
       "severity": "neutral"
     },
@@ -293,7 +293,7 @@
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 44.11747152480754,
+      "rsi": 44.11747152480862,
       "score": 0.0,
       "severity": "neutral"
     },
@@ -302,7 +302,7 @@
       "first_alert_on": null,
       "last_notified_on": "2026-11-02",
       "last_seen_on": "2026-12-16",
-      "rsi": 46.43698852663452,
+      "rsi": 46.43698852663486,
       "score": 0.0,
       "severity": "neutral"
     },
@@ -311,7 +311,7 @@
       "first_alert_on": null,
       "last_notified_on": "2026-10-27",
       "last_seen_on": "2026-12-16",
-      "rsi": 45.85992118632487,
+      "rsi": 45.859921186322026,
       "score": 0.0,
       "severity": "neutral"
     },
@@ -320,7 +320,7 @@
       "first_alert_on": null,
       "last_notified_on": "2026-10-19",
       "last_seen_on": "2026-12-16",
-      "rsi": 46.51240339821668,
+      "rsi": 46.5124033982165,
       "score": 0.0,
       "severity": "neutral"
     },
@@ -329,7 +329,7 @@
       "first_alert_on": null,
       "last_notified_on": "2026-11-06",
       "last_seen_on": "2026-12-16",
-      "rsi": 44.5830323044738,
+      "rsi": 44.58303230447378,
       "score": 0.0,
       "severity": "neutral"
     },
@@ -338,7 +338,7 @@
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 32.772908293720576,
+      "rsi": 32.7729082937189,
       "score": 20.3,
       "severity": "watch"
     },
@@ -347,7 +347,7 @@
       "first_alert_on": null,
       "last_notified_on": "2026-11-20",
       "last_seen_on": "2026-12-16",
-      "rsi": 36.12486108014267,
+      "rsi": 36.124861079075664,
       "score": 20.2,
       "severity": "watch"
     },
@@ -356,7 +356,7 @@
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 44.49806860117485,
+      "rsi": 44.4980686011731,
       "score": 0.0,
       "severity": "neutral"
     },
@@ -365,7 +365,7 @@
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 47.80503416123651,
+      "rsi": 47.8050341612365,
       "score": 0.0,
       "severity": "neutral"
     },
@@ -374,7 +374,7 @@
       "first_alert_on": null,
       "last_notified_on": "2026-11-20",
       "last_seen_on": "2026-12-16",
-      "rsi": 35.8760601913275,
+      "rsi": 35.87606019182624,
       "score": 20.3,
       "severity": "watch"
     },
@@ -383,7 +383,7 @@
       "first_alert_on": null,
       "last_notified_on": null,
       "last_seen_on": "2026-12-16",
-      "rsi": 52.544399457464586,
+      "rsi": 52.54439945741938,
       "score": 0.0,
       "severity": "neutral"
     },
@@ -392,11 +392,11 @@
       "first_alert_on": null,
       "last_notified_on": "2026-11-20",
       "last_seen_on": "2026-12-16",
-      "rsi": 36.1852344873271,
+      "rsi": 36.18523448732626,
       "score": 20.0,
       "severity": "watch"
     }
   },
-  "updated_at": "2026-12-16T21:56:31+00:00",
+  "updated_at": "2026-12-17T18:41:33+00:00",
   "version": 1
 }
